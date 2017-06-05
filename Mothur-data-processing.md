@@ -1,5 +1,5 @@
-Data processing after generating a complete database using Mothur "create.database" script.
-Separate the taxonomy data associated with the Otus information.
+### Data processing after generating a complete database using Mothur "create.database" script.
+### Separate the taxonomy data associated with the Otus information.
 
 #########################################################################################
 #!/usr/bin/env python
