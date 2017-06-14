@@ -1,1 +1,1 @@
-Welcome to the python wiki!
+Set resfinder to analyze Antimicrobial Resistance Renes (ARGs)
