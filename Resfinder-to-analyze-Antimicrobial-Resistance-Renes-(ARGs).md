@@ -1,1 +1,1 @@
-Set resfinder to analyze Antimicrobial Resistance Renes (ARGs)
+Dowload zip file containing all resistance genes from ResFinder.
