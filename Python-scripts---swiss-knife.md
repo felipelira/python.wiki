@@ -3,5 +3,5 @@ Sort of scripts created for specific proposes during the elaboration and develop
 **gbk2contig.py**
 	Extract contigs from .gbk files and save them as .gbk
 	
-**[https://github.com/felipelira/python/blob/master/bhit_by_coverage.py](https://github.com/felipelira/python/blob/master/bhit_by_coverage.py)**
+[bhit_by_coverage.py](https://github.com/felipelira/python/blob/master/bhit_by_coverage.py)
 	Filter blast.output matches (tabular format) by coverage.
