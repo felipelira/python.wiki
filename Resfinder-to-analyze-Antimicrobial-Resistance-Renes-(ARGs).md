@@ -1,1 +1,0 @@
-Dowload zip file containing all resistance genes from ResFinder.
