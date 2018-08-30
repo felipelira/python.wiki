@@ -5,3 +5,6 @@ Sort of scripts created for specific proposes during the elaboration and develop
 	
 [bhit_by_coverage.py](https://github.com/felipelira/python/blob/master/bhit_by_coverage.py)
 	Filter blast.output matches (tabular format) by coverage.
+
+[split_fasta.py](https://github.com/felipelira/python/blob/master/split_fasta.py)
+	Separate a multifasta file in individual files.
